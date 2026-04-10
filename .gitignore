@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.app_state/
+outputs/
+output_*.csv
+
+# Keep source docs/config/code, ignore local temp data copies
+images_tiff/*.tif
+images_tiff/sample_clip/
